@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HelpDesk</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Тикеты</h1>
+            <button id="add-ticket-btn" class="btn btn-primary">+ Добавить тикет</button>
+        </div>
+        <div class="tickets-list" id="tickets-list">
+            <div class="loading">Загрузка...</div>
+        </div>
+    </div>
+
+    <!-- Модальное окно для добавления/редактирования -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modal-title">Добавление тикета</h3>
+                <span class="modal-close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <label for="ticket-name">Краткое описание</label>
+                    <input type="text" id="ticket-name" class="form-control" placeholder="Введите название">
+                </div>
+                <div class="form-group">
+                    <label for="ticket-description">Подробное описание</label>
+                    <textarea id="ticket-description" class="form-control" rows="5"
+                        placeholder="Введите описание"></textarea>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button id="modal-cancel" class="btn btn-secondary">Отмена</button>
+                <button id="modal-save" class="btn btn-primary">Сохранить</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно для подтверждения удаления -->
+    <div id="delete-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Удаление тикета</h3>
+                <span class="modal-close-delete">&times;</span>
+            </div>
+            <div class="modal-body">
+                <p>Вы уверены, что хотите удалить тикет? Это действие необратимо.</p>
+            </div>
+            <div class="modal-footer">
+                <button id="delete-cancel" class="btn btn-secondary">Отмена</button>
+                <button id="delete-confirm" class="btn btn-danger">Удалить</button>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
